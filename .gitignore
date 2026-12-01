@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.js
+!*.config.js
+.DS_Store
+.env
+inputs/*.txt
+!inputs/.gitkeep

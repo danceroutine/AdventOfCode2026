@@ -1,0 +1,14 @@
+{
+  "name": "adventofcode",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "day": "tsx",
+    "day:01": "tsx src/day01.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
