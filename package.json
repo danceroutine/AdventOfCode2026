@@ -2,9 +2,11 @@
   "name": "adventofcode",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
-    "day": "tsx",
-    "day:01": "tsx src/day01.ts"
+    "day": "tsx scripts/run-day.ts"
   },
   "devDependencies": {
     "@types/node": "^22.10.1",

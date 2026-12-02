@@ -4,5 +4,6 @@ dist/
 !*.config.js
 .DS_Store
 .env
+.last-day
 inputs/*.txt
 !inputs/.gitkeep
